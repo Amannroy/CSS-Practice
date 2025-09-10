@@ -1,0 +1,69 @@
+
+/* Tag Element Selector */
+/* h1{
+    background-color: green;
+    font-size: 50px;
+}
+ul{
+    background-color: aquamarine;
+}
+h2{
+    background-color: yellow;
+} */
+
+/* Id Base Selector (#)-> Unique*/
+/* #first{
+    background-color: blue;
+} */
+
+/* Class Base Selector (.)-> Grouping*/
+/* .third{
+    background-color: orange;
+}
+.fourth{
+    background-color: blueviolet;
+} */
+
+/* Group Based Selector */
+/* h1, .fourth, #first{
+    background-color: aqua;
+} */
+
+/* h1{
+    background-color: rgba(159, 19, 161, 0.5);
+} */
+
+/* Font -> pixel full form-> Picture Element*/ 
+/* h1{
+    font-size: 40px;
+} */
+
+/* ul{
+    font-size: 20px;
+}
+li{
+    font-size: 1em; // em means iska size parent ke according multiply hoga(here li paarent is ul. If uppose ul is 20px then li will be also 20px) */
+}
+/* h2{
+   font-size: 2vw; // width ke 2% uske font ka size hoga
+} 
+li{
+    font-size: 5vh;
+} */
+
+h2{
+   font-family: "Work Sans", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 300;
+   font-style: normal;
+
+}
+
+/* ul{
+    font-size:50px;
+} */
+/* Percentage Unit(%)-> It defines a size that is relative to the size of its direct parent */
+/* li{
+    font-size: 50%; // li ka font-size ul ke 50% size ke barabar hoga(If ul size is 50px then li will be 25px)
+} */
+
